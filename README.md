@@ -1,10 +1,7 @@
 # Spring_Notes
 
-Dependency injection
-<img width="1198" height="543" alt="image" src="https://github.com/user-attachments/assets/0b694c74-3bb2-4e69-a202-e61dc72881f0" />
-
-
 #  Dependency Injection in Spring
+<img width="1198" height="543" alt="image" src="https://github.com/user-attachments/assets/0b694c74-3bb2-4e69-a202-e61dc72881f0" />
 
 ## What is Dependency Injection (DI)?
 
